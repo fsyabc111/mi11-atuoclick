@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">连点器</string>
+    <string name="accessibility_description">连点器需要此权限来模拟点击屏幕，必须开启才能工作。</string>
+
+    <string name="status_granted">已开启</string>
+    <string name="status_denied">未开启</string>
+
+    <string name="title_overlay">悬浮窗权限</string>
+    <string name="title_accessibility">无障碍服务</string>
+    <string name="title_notification">通知权限</string>
+    <string name="title_battery">电池优化</string>
+
+    <string name="btn_open">去开启</string>
+    <string name="btn_start_overlay">启动悬浮球</string>
+    <string name="btn_stop_all">停止并关闭悬浮球</string>
+
+    <string name="permission_hint">按顺序开启以上权限后才能正常使用。\n\n小米 / HyperOS 额外步骤：\n1. 设置 → 应用设置 → 应用管理 → 连点器 → 自启动：打开\n2. 省电策略改为「无限制」\n3. 最近任务里给连点器加锁\n4. 无障碍服务在重启手机后可能需要重新开启</string>
+
+    <string name="disclaimer">注意：部分联网游戏会检测无障碍服务或悬浮窗，可能导致点击无效甚至判定异常，请自行评估使用场景。</string>
+
+    <string name="toast_overlay_denied">请先授予悬浮窗权限</string>
+    <string name="toast_accessibility_denied">请先开启无障碍服务</string>
+    <string name="toast_service_lost">无障碍服务已断开，连点已停止</string>
+</resources>
